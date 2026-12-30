@@ -4,7 +4,7 @@ description: "Designing a modern B2B weather command center"
 date: "2023-03-01"
 ---
 
-![AccuWeather for Business Portal](/project-images/accuweather-images/afb-home.png)
+![AccuWeather for Business Portal](/project-images/accuweather-images/afb-home.webp)
 
 In March 2023 at Work & Co, we partnered with **AccuWeather for Business (AFB)**—AccuWeather’s B2B offering that delivers enterprise-grade weather data services through a distributed set of products and services.
 
@@ -39,7 +39,7 @@ We clarified the portal’s role and value in one line:
 
 That framing shaped everything—especially the emphasis on turning information into decisions and action.
 
-![AccuWeather for Business Portal](/project-images/accuweather-images/afb-notifications-dashboard.png)
+![AccuWeather for Business Portal](/project-images/accuweather-images/afb-notifications-dashboard.webp)
 
 ## Strategy: simplify to scale
 
@@ -67,19 +67,19 @@ A dashboard for local weather, forecasts, watchlists, settings, and clear pathwa
 Action-oriented notifications and alerts, with a fully navigable/searchable map and timing of weather events (Gantt-style view) relevant to customer locations—solving:  
 “I want to see the most important notifications and events affecting my locations and easily drill into timing and details.”
 
-![AccuWeather for Business Portal](/project-images/accuweather-images/afb-notification-detail.png)
+![AccuWeather for Business Portal](/project-images/accuweather-images/afb-notification-detail.webp)
 
 **Locations**  
 A structured way to view and manage watchlists and locations, with quick access to location detail panels—solving:  
 “I want to see the locations most important to me and easily access the rest.”
 
-![AccuWeather for Business Portal](/project-images/accuweather-images/afb-locations.png)
+![AccuWeather for Business Portal](/project-images/accuweather-images/afb-locations.webp)
 
 **Insights**  
 A dedicated space to configure reporting on past and future weather events and set alerts for upcoming ones—solving:  
 “I want to use weather data, past and upcoming, to make the best decisions for my company.”
 
-![AccuWeather for Business Portal](/project-images/accuweather-images/afb-insights.png)
+![AccuWeather for Business Portal](/project-images/accuweather-images/afb-insights.webp)
 
 ## What I’m proud of (and the bittersweet ending)
 

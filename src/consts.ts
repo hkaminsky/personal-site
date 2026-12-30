@@ -11,7 +11,7 @@ export const SITE: Site = {
 
 export const HOME: Metadata = {
   TITLE: "Home",
-  DESCRIPTION: "Astro Nano is a minimal and lightweight blog and portfolio.",
+  DESCRIPTION: "Harrison Kaminsky is a Brooklyn-based digital product leader at Work & Co who has led award-winning work for brands like Gatorade, Samsung, and Meta.",
 };
 
 export const BLOG: Metadata = {
