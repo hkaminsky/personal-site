@@ -5,7 +5,7 @@ date: "Jun 01 2023"
 demoURL: "https://www.cruisecritic.com"
 ---
 
-![Cruise Critic Redesign](/project-images/cruise-critic-images/cruise-home.png)
+![Cruise Critic Redesign](/project-images/cruise-critic-images/cruise-home.webp)
 
 In June 2023 at Work & Co, we partnered with **Cruise Critic (a Tripadvisor company)** to rethink and redesign their site with a clear goal: **increase engagement and shopping intent—especially for new audiences—while setting Cruise Critic up for measurable conversion and growth over time.**
 
@@ -49,7 +49,7 @@ That product brief became the anchor: a clear articulation of what the experienc
 A major challenge was Cruise Critic’s **ad-driven revenue model**. It couldn’t be disrupted—ads were a primary revenue source—so our approach needed to be **additive**: protect existing revenue while exploring new opportunities.
 <br>
 
-![Cruise Critic Redesign](/project-images/cruise-critic-images/cruise-search-page.png)
+![Cruise Critic Redesign](/project-images/cruise-critic-images/cruise-search-page.webp)
 
 ## Key challenges (and the opportunities they created)
 
@@ -65,7 +65,7 @@ Our research distilled into five core challenges that shaped the design directio
 
 Given the project timeline and the need to minimize disruption, we focused on three core user journeys and created a suite of templates + a component library that Cruise Critic could use as a scalable foundation for iterative testing.
 
-![Cruise Critic Redesign](/project-images/cruise-critic-images/cruise-detail-page.png)
+![Cruise Critic Redesign](/project-images/cruise-critic-images/cruise-detail-page.webp)
 
 ### Core journeys we designed for
 
@@ -73,7 +73,7 @@ Given the project timeline and the need to minimize disruption, we focused on th
 - Learning about options while researching cruises  
 - Returning to Cruise Critic after having already gone on a cruise
 
-![Cruise Critic Redesign](/project-images/cruise-critic-images/cruise-wizard.png)
+![Cruise Critic Redesign](/project-images/cruise-critic-images/cruise-wizard.webp)
 
 ### Deliverables
 

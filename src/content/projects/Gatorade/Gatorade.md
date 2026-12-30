@@ -34,7 +34,7 @@ Gatorade has massive brand awareness, but building a DTC business requires a dif
 
 We started by clarifying Gatorade.com’s role in the ecosystem and shaping the offering around products that differentiate direct: reusable bottles, powders, pods, chews, tablets, equipment, and customization—supported by a content and merchandising approach built for education and conversion.
 
-![AI Bottle](/project-images/gatorade-images/1-gatorade-streamlined-assortment.png)
+![AI Bottle](/project-images/gatorade-images/1-gatorade-streamlined-assortment.webp)
 
 ### 2) Commerce features designed to lift AOV + UPT
 
@@ -46,7 +46,7 @@ We launched multiple features to increase basket-building and make purchasing �
 - Bulk ordering through a Team Shop experience
 - Gift cards
 
-![AI Bottle](/project-images/gatorade-images/2-gatorade-incentive-construct.png)
+![AI Bottle](/project-images/gatorade-images/2-gatorade-incentive-construct.webp)
 
 ### 3) Drops — limited-edition releases for super-fans
 
@@ -56,7 +56,7 @@ We built the experience to support launch moments, scarcity-driven urgency, and 
 
 Drops included collaborations and releases with names like **Caitlin Clark, Eric Emanuel, DJ Khaled, Luka Dončić, Stranger Things, Kristin Juszczyk, the Florida Gators**, and more.
 
-![AI Bottle](/project-images/gatorade-images/3-gatorade-khaled-drop.jpg)
+![AI Bottle](/project-images/gatorade-images/3-gatorade-khaled-drop.webp)
 
 ### 4) Merchandising + education grounded in sports science
 
@@ -64,7 +64,7 @@ We built product landing pages and PDP experiences that aren’t just “spec sh
 
 That included introducing GSSI (Gatorade Sports Science Institute) research and athlete performance storytelling directly into the shopping experience, so products are framed around *when to use them, why they work, and what they’re for.*
 
-![AI Bottle](/project-images/gatorade-images/4-gatorade-merchandising.png)
+![AI Bottle](/project-images/gatorade-images/4-gatorade-merchandising.webp)
 
 ### 5) Fuel Plan — guided recommendations for athletes
 
@@ -72,7 +72,7 @@ We created a Fuel Plan experience that helps athletes answer a few questions abo
 
 This was a key moment of moving from “catalog” to “coaching.”
 
-![AI Bottle](/project-images/gatorade-images/5-gatorade-fuel-plan.png)
+![AI Bottle](/project-images/gatorade-images/5-gatorade-fuel-plan.webp)
 
 ### 6) Customization experiences (and pushing the ceiling with AI)
 
@@ -94,9 +94,9 @@ Bringing this to life meant solving for more than UI polish:
 The launch earned major industry recognition, and I had the opportunity to bring the experience to SXSW—presenting and demoing it live for festival-goers and industry folks.
 <br>
 
-![AI Bottle](/project-images/gatorade-images/gatorade-ai-press-asset.png)
+![AI Bottle](/project-images/gatorade-images/gatorade-ai-press-asset.webp)
 <br>
-![AI Bottle](/project-images/gatorade-images/6-gatorade-ai-layers.png)
+![AI Bottle](/project-images/gatorade-images/6-gatorade-ai-layers.webp)
 
 ### 7) Gatorade iD — loyalty program strategy + execution
 
@@ -106,7 +106,7 @@ We implemented Oracle CrowdTwist and designed a custom program experience includ
 
 A key unlock was launching **omnichannel earning**—members can upload receipts from any retailer that sells Gatorade and earn points on Gatorade.com, turning everyday purchases into a relationship that continues directly with the brand.
 
-![AI Bottle](/project-images/gatorade-images/7-gatorade-gid.png)
+![AI Bottle](/project-images/gatorade-images/7-gatorade-gid.webp)
 
 ## My role
 
