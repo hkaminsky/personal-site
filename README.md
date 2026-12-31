@@ -23,6 +23,7 @@ Good to know:
 - Content filenames must end in `.md`, or they won't appear on the site.
 - Add `draft: true` to the top section of a blog post or project to hide it.
 - Save project images as WebP, at most 1920px wide, to keep pages fast.
+- Describe what each image shows in its square brackets: `![Cruise search results with filters](/project-images/...)`.
 
 ## Running it locally
 

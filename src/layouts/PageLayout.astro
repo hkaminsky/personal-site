@@ -11,12 +11,13 @@ type Props = {
 };
 
 const { title, description, noindex = false } = Astro.props;
+const fullTitle = title.includes(SITE.NAME) ? title : `${title} | ${SITE.NAME}`;
 ---
 
 <!doctype html>
 <html lang="en">
   <head>
-    <Head title={`${title} | ${SITE.NAME}`} description={description} noindex={noindex} />
+    <Head title={fullTitle} description={description} noindex={noindex} />
   </head>
   <body>
     <Header />

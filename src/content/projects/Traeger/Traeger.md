@@ -5,7 +5,7 @@ date: "March 2022"
 demoURL: "https://apps.apple.com/us/app/traeger/id1094569463"
 repoURL: ""
 ---
-![Traeger App](/project-images/traeger-images/traeger_complilation.webp)
+![Collage of Traeger app screens with recipes, grill controls, and cook data](/project-images/traeger-images/traeger_complilation.webp)
 <br>
 In March 2022, at Work & Co, I led strategy, design, and development for Traeger’s completely revamped mobile app—native on both iOS and Android.
 
@@ -35,26 +35,26 @@ A core pillar was letting users connect the app to their WiFi-enabled grill so t
 
 Reliability and confidence here were essential for broadening loyalty: if the control experience isn’t trustworthy, nothing else matters.
 
-![Traeger App](/project-images/traeger-images/2-connected_grill_controls.webp)
+![Three grill control screens showing temperature, timer, probe, and smoke settings](/project-images/traeger-images/2-connected_grill_controls.webp)
 
 ### 3) Interactive recipes + guides + videos (culinary authority)
 We built a robust library of interactive recipes and educational content—guides and videos designed to teach skills and techniques, not just provide inspiration.
 
 This was a direct expression of the “culinary authority” goal: helping users learn *why* something works, not just *what* to do.
 
-![Traeger App](/project-images/traeger-images/3-interactive_recipes_and_guides.webp)
+![Learn section with grilling guides, a smoked salmon how-to, and a plating video](/project-images/traeger-images/3-interactive_recipes_and_guides.webp)
 
 ### 4) Guided Cooks — “set it and forget it” (with confidence)
 We introduced Guided Cooks: a step-by-step cooking path that lets the user hand off parts of the cook to the grill—timers, temperature changes, and alerts—based on live temperature data.
 
 It reduces anxiety for new cooks (broadening loyalty), reinforces Traeger’s expertise through coaching (authority), and creates an experience you want to repeat (recurring engagement).
 
-![Traeger App](/project-images/traeger-images/4-guided_cooks.webp)
+![Guided Cooks screens with step-by-step instructions and live grill status](/project-images/traeger-images/4-guided_cooks.webp)
 
 ### 5) Live + past cook data (make every cook a little better)
 We enabled users to track and interact with cook data during and after sessions, building a loop where past cooks help improve future cooks—making progress visible and reinforcing loyalty over time.
 
-![Traeger App](/project-images/traeger-images/5-live_and_past_cook_data.webp)
+![Cook history with photos, notes, grill temperature, and pellet levels](/project-images/traeger-images/5-live_and_past_cook_data.webp)
 
 ### 6) Photos + sharing
 Users could capture and share photos of what they made—bringing pride, personality, and a lightweight social layer into the experience.
@@ -62,7 +62,7 @@ Users could capture and share photos of what they made—bringing pride, persona
 ### 7) Achievements + badging
 We built a branded achievements/badging system to add motivation and stickiness—rewarding exploration, consistency, and skill-building over time, and giving users more reasons to return beyond a single cook.
 
-![Traeger App](/project-images/traeger-images/7-achievements_and_badging.webp)
+![Progress screens showing cooking levels, badges, and milestones](/project-images/traeger-images/7-achievements_and_badging.webp)
 
 ### 8) MEATER integration mid-project
 Midway through the work, Traeger acquired MEATER. We had to integrate MEATER probe firmware into the app experience—absorbing new complexity and shifting requirements while maintaining momentum toward launch.

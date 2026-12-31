@@ -10,7 +10,7 @@ export const SITE: Site = {
 };
 
 export const HOME: Metadata = {
-  TITLE: "Home",
+  TITLE: "Harrison Kaminsky | Digital Product Leader",
   DESCRIPTION: "Harrison Kaminsky is a Brooklyn-based digital product leader at Work & Co who has led award-winning work for brands like Gatorade, Samsung, and Meta.",
 };
 
@@ -26,7 +26,7 @@ export const WORK: Metadata = {
 
 export const PROJECTS: Metadata = {
   TITLE: "Projects",
-  DESCRIPTION: "A collection of my projects, with links to repositories and demos.",
+  DESCRIPTION: "Selected product work for brands like Gatorade, Traeger, AccuWeather, and Samsung, plus awards and recognition.",
 };
 
 export const AWARDS: Metadata = {
