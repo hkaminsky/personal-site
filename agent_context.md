@@ -8,7 +8,7 @@ This is Harrison Kaminsky's personal portfolio website showcasing work history, 
 
 ## Technology Stack
 
-- **Framework:** Astro 4.x (static site generator)
+- **Framework:** Astro 7.x (static site generator)
 - **Styling:** Tailwind CSS 3.x with @tailwindcss/typography
 - **Language:** TypeScript
 - **Content:** Markdown and MDX
@@ -19,9 +19,10 @@ This is Harrison Kaminsky's personal portfolio website showcasing work history, 
 
 - `@astrojs/mdx` - MDX support for components in markdown
 - `@astrojs/sitemap` - Auto-generated sitemap
-- `@astrojs/tailwind` - Tailwind integration
+- `@astrojs/markdown-remark` - Markdown processor that supports the custom rehype plugins
+- `autoprefixer` / `postcss` - Run Tailwind through `postcss.config.mjs`
 - `clsx` / `tailwind-merge` - Utility class handling
-- `unist-util-visit` - Used by custom rehype plugin
+- `unist-util-visit` - Used by custom rehype plugins
 
 ## Multi-Environment Deployment
 
@@ -80,6 +81,7 @@ A second plugin (`src/lib/rehype-lazy-images.mjs`) lazy-loads markdown images an
 │   ├── pages/          # Route pages
 │   ├── styles/         # Global CSS
 │   ├── consts.ts       # Site configuration
+│   ├── content.config.ts  # Content collections and schemas
 │   └── types.ts        # TypeScript types
 ├── public/
 │   ├── CNAME           # Custom domain for GitHub Pages
@@ -97,7 +99,7 @@ The project uses `@*` as a path alias to `./src/*`:
 
 ## Content Collections
 
-Content is managed via Astro Content Collections with the following schemas:
+Content is managed via Astro Content Collections, defined in `src/content.config.ts`, with the following schemas:
 
 ### Blog (`src/content/blog/`)
 
