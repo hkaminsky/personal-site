@@ -9,7 +9,8 @@ export function formatDate(date: Date) {
   return Intl.DateTimeFormat("en-US", {
     month: "short",
     day: "2-digit",
-    year: "numeric"
+    year: "numeric",
+    timeZone: "UTC"
   }).format(date);
 }
 
@@ -22,8 +23,8 @@ export function readingTime(html: string) {
 }
 
 export function dateRange(startDate: Date, endDate?: Date | string): string {
-  const startMonth = startDate.toLocaleString("default", { month: "long" });
-  const startYear = startDate.getFullYear().toString();
+  const startMonth = startDate.toLocaleString("default", { month: "long", timeZone: "UTC" });
+  const startYear = startDate.getUTCFullYear().toString();
   let endMonth;
   let endYear;
 
@@ -32,8 +33,8 @@ export function dateRange(startDate: Date, endDate?: Date | string): string {
       endMonth = "";
       endYear = endDate;
     } else {
-      endMonth = endDate.toLocaleString("default", { month: "long" });
-      endYear = endDate.getFullYear().toString();
+      endMonth = endDate.toLocaleString("default", { month: "long", timeZone: "UTC" });
+      endYear = endDate.getUTCFullYear().toString();
     }
   }
 

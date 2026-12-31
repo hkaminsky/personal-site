@@ -55,13 +55,16 @@ article {
   }
 }
 
-.animate {
-  @apply opacity-0 translate-y-3;
-  @apply transition-all duration-700 ease-out;
-}
+/* Content is only hidden for the reveal when the script in Head.astro is running */
+@media (prefers-reduced-motion: no-preference) {
+  .js .animate {
+    @apply opacity-0 translate-y-3;
+    @apply transition-all duration-700 ease-out;
+  }
 
-.animate.show {
-  @apply opacity-100 translate-y-0;
+  .js .animate.show {
+    @apply opacity-100 translate-y-0;
+  }
 }
 
 html #back-to-top {

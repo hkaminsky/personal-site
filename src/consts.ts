@@ -34,6 +34,11 @@ export const AWARDS: Metadata = {
   DESCRIPTION: "Recognition and awards received for outstanding work and achievements.",
 };
 
+export const NOT_FOUND: Metadata = {
+  TITLE: "Page not found",
+  DESCRIPTION: "This page doesn't exist or has moved.",
+};
+
 export const PROJECTS_PASSWORD = "kaminskyproject";
 
 export const SOCIALS: Socials = [

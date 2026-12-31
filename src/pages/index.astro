@@ -32,9 +32,9 @@ const work = await Promise.all(
 
 <PageLayout title={HOME.TITLE} description={HOME.DESCRIPTION}>
   <Container>
-    <h4 class="animate font-semibold text-black dark:text-white">
+    <h1 class="animate font-semibold text-black dark:text-white">
       Hi, I'm Harry <span class="text-xl">👋🏻</span> 
-    </h4>
+    </h1>
     <div class="space-y-16">
       <section>
         <article class="space-y-4">
@@ -49,9 +49,9 @@ const work = await Promise.all(
 
       <section class="animate space-y-6">
         <div class="flex flex-wrap gap-y-2 items-center justify-between">
-          <h5 class="font-semibold text-black dark:text-white">
+          <h2 class="font-semibold text-black dark:text-white">
             Recent projects
-          </h5>
+          </h2>
           <Link href="/projects">
             See all projects
           </Link>
@@ -67,9 +67,9 @@ const work = await Promise.all(
 
       <section class="animate space-y-6">
         <div class="flex flex-wrap gap-y-2 items-center justify-between">
-          <h5 class="font-semibold text-black dark:text-white">
+          <h2 class="font-semibold text-black dark:text-white">
             Work
-          </h5>
+          </h2>
           <Link href="/work">
             See all work
           </Link>
@@ -77,9 +77,9 @@ const work = await Promise.all(
         <ul class="flex flex-col space-y-4">
           {work.map(entry => (
             <li>
-              <div class="font-semibold text-black dark:text-white">
+              <h3 class="font-semibold text-black dark:text-white">
                 {entry.data.company}
-              </div>
+              </h3>
               <div class="text-sm opacity-75">
                 {dateRange(entry.data.dateStart, entry.data.dateEnd)}
               </div>
@@ -96,9 +96,9 @@ const work = await Promise.all(
 
       <section class="animate space-y-6">
         <div class="flex flex-wrap gap-y-2 items-center justify-between">
-          <h5 class="font-semibold text-black dark:text-white">
+          <h2 class="font-semibold text-black dark:text-white">
             Latest writing
-          </h5>
+          </h2>
           <Link href="/blog">
             See all writing
           </Link>
@@ -113,9 +113,9 @@ const work = await Promise.all(
       </section>
 
       <section class="animate space-y-4">
-        <h5 class="font-semibold text-black dark:text-white">
+        <h2 class="font-semibold text-black dark:text-white">
           Let's connect
-        </h5>
+        </h2>
         <article>
           <p>
             If you want to get in touch with me about something or just to say hi,
