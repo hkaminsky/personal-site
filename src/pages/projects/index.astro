@@ -49,11 +49,11 @@ const awards = await Promise.all(
                   {entry.data.organization} ({entry.data.date.getUTCFullYear()})
                 </h3>
                 {entry.data.project && (
-                  <div class="text-sm opacity-75">
+                  <div class="text-sm opacity-90 dark:opacity-75">
                     {entry.data.project}
                   </div>
                 )}
-                <div class="text-sm opacity-75 mt-2 space-y-1">
+                <div class="text-sm opacity-90 dark:opacity-75 mt-2 space-y-1">
                   {entry.data.awards && entry.data.awards.length > 0 && (
                     <div class="flex flex-wrap items-center gap-2">
                       <span class="font-semibold">Awards:</span>
@@ -83,7 +83,7 @@ const awards = await Promise.all(
                     <svg 
                       xmlns="http://www.w3.org/2000/svg" 
                       viewBox="0 0 24 24"
-                      class="inline-block w-4 h-4 mr-1.5 stroke-2 fill-none stroke-current opacity-75">
+                      class="inline-block w-4 h-4 mr-1.5 stroke-2 fill-none stroke-current opacity-90 dark:opacity-75">
                       <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
                       <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
                     </svg>
@@ -92,7 +92,7 @@ const awards = await Promise.all(
                         <Link href={link.url} external>
                           {link.label}
                         </Link>
-                        {index < entry.data.links!.length - 1 && <span class="opacity-75"> • </span>}
+                        {index < entry.data.links!.length - 1 && <span class="opacity-90 dark:opacity-75"> • </span>}
                       </>
                     ))}
                   </div>
