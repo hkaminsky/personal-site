@@ -5,7 +5,7 @@ date: "Apr 01 2020"
 demoURL: "https://www.getmerchaid.com/"
 ---
 
-![Merch Aid](/project-images/merch-aid/merch-aid-collage.webp)
+![Collage of Merch Aid shirts, tote bags, posters, and packaging](/project-images/merch-aid/merch-aid-collage.webp)
 
 Merch Aid was a scrappy, fast-moving fundraising platform built during the early months of COVID—when the future of local small businesses (especially in NYC) was suddenly in real danger. The idea was straightforward: help shuttered businesses generate urgent cash to cover rent and wages by selling merchandise people would actually want to wear—created in collaboration with artists and designers.
 
@@ -13,7 +13,7 @@ Merch Aid was a scrappy, fast-moving fundraising platform built during the early
 
 In April 2020, the stakes were painfully clear: many NYC small businesses weren’t going to make it through lockdown. Merch Aid set out to create a new revenue stream for these neighborhood spots—one that could move quickly, scale beyond a single community, and send **100% of profits directly back to the business owners.**
 
-![Merch Aid](/project-images/merch-aid/merch-aid-casamag.webp)
+![Casa Magazines T-shirt designed by illustrator Matt Wiley](/project-images/merch-aid/merch-aid-casamag.webp)
 
 ## What we built (and how it worked)
 
@@ -23,7 +23,7 @@ The roster of collaborators included names like **Paula Scher, Timothy Goodman, 
 
 Merch Aid started in NYC and quickly expanded beyond it, supporting small businesses in places like **LA and Austin** as well.
 
-![Merch Aid](/project-images/merch-aid/merch-aid-labon.webp)
+![Framed La Bonbonniere poster designed by Paula Scher](/project-images/merch-aid/merch-aid-labon.webp)
 
 ## Launch + results
 
@@ -35,7 +35,7 @@ The platform:
 - Reached **top 5% of Shopify stores** in sales during the first two months
 - Returned **100% of profits** to the businesses themselves
 
-![Merch Aid](/project-images/merch-aid/merch-aid-ugc.webp)
+![Social media posts of customers wearing Merch Aid shirts and carrying totes](/project-images/merch-aid/merch-aid-ugc.webp)
 
 ## My role
 
@@ -49,7 +49,7 @@ I joined shortly after the initial launch and jumped in wherever the work was ha
 
 It was genuinely bootstrapped—high output, lots of moving pieces, and a team doing whatever it took to keep the engine running day after day.
 
-![Merch Aid](/project-images/merch-aid/merch-aid-nynico.webp)
+![Astor Place Hairstylists tote bag designed with New York Nico](/project-images/merch-aid/merch-aid-nynico.webp)
 
 ## Coverage + awards
 

@@ -2,6 +2,8 @@
 import Container from "@components/Container.astro";
 import { SITE } from "@consts";
 import BackToTop from "@components/BackToTop.astro";
+
+const year = new Date().getFullYear();
 ---
 
 <footer class="animate">
@@ -13,7 +15,7 @@ import BackToTop from "@components/BackToTop.astro";
     </div>
     <div class="flex justify-between items-center">
       <div>
-        &copy; 2025 {`|`} {SITE.NAME}
+        &copy; <span id="copyright-year">{year}</span> {`|`} {SITE.NAME}
       </div>
       <div class="flex flex-wrap gap-1 items-center">
         <button
@@ -68,3 +70,8 @@ import BackToTop from "@components/BackToTop.astro";
     </div>
   </Container>
 </footer>
+
+<script is:inline>
+  // Keeps the year current even if the site hasn't been republished since January
+  document.getElementById("copyright-year").textContent = new Date().getFullYear();
+</script>

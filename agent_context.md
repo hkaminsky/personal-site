@@ -325,7 +325,7 @@ These are available for client-side use via `import.meta.env.VITE_SUPABASE_URL`.
 1. Create folder: `src/content/projects/[ProjectName]/`
 2. Add markdown file: `[ProjectName].md` with frontmatter
 3. Add images to: `public/project-images/[project-name]-images/` (WebP, at most 1920px wide)
-4. Reference images in markdown as: `![Alt](/project-images/[project-name]-images/image.webp)`
+4. Reference images in markdown as: `![Description of what the image shows](/project-images/[project-name]-images/image.webp)`
 
 ### Adding a Blog Post
 

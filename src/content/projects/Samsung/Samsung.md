@@ -32,7 +32,7 @@ We created an **official Star Wars AR experience** that lived **natively inside 
 
 Users could discover and view film-accurate ships in AR—bringing a “this is happening right here, right now” feeling to everyday spaces and fueling the kind of social sharing that creates real FOMO.
 
-![Invasion](/project-images/samsung-images/samsung-falcon.webp)
+![Millennium Falcon in augmented reality above Times Square](/project-images/samsung-images/samsung-falcon.webp)
 
 ## How we approached it
 
@@ -50,13 +50,13 @@ We launched at opening weekend with a **geofenced debut at the Dolby Theatre in 
 
 Once the invasion started showing up on social, demand outpaced the plan—people wanted the ships in their cities too—so we **lifted the geofence** and let the experience scale.
 
-![Invasion](/project-images/samsung-images/samsung-map.webp)
+![U.S. map of cities where Star Wars ships appeared, from Los Angeles to New York](/project-images/samsung-images/samsung-map.webp)
 
 ## Impact
 
 Invasion #withGalaxy led to a **36% increase in daily active users** for Samsung Members during the campaign window.
 
-![Invasion](/project-images/samsung-images/samsung-ugc.webp)
+![Grid of user photos showing Star Wars ships in the sky over different places](/project-images/samsung-images/samsung-ugc.webp)
 
 ## My role
 
