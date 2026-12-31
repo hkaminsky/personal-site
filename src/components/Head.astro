@@ -60,6 +60,25 @@ const { title, description, image = "/link-preview.png", noindex = false } = Ast
 <!-- <ViewTransitions  /> -->
 
 <script is:inline>
+  document.documentElement.classList.add("js");
+
+  // Browsers can block storage, so reading or saving must never stop the page
+  function readStorage(type, key) {
+    try {
+      return window[type].getItem(key);
+    } catch {
+      return null;
+    }
+  }
+
+  function writeStorage(type, key, value) {
+    try {
+      window[type].setItem(key, value);
+    } catch {
+      // The choice still applies to this page
+    }
+  }
+
   function init() {
     preloadTheme();
     onScroll();
@@ -73,25 +92,25 @@ const { title, description, image = "/link-preview.png", noindex = false } = Ast
 
     const lightThemeButton = document.getElementById("light-theme-button");
     lightThemeButton?.addEventListener("click", () => {
-      localStorage.setItem("theme", "light");
+      writeStorage("localStorage", "theme", "light");
       toggleTheme(false);
     });
 
     const darkThemeButton = document.getElementById("dark-theme-button");
     darkThemeButton?.addEventListener("click", () => {
-      localStorage.setItem("theme", "dark");
+      writeStorage("localStorage", "theme", "dark");
       toggleTheme(true);
     });
 
     const systemThemeButton = document.getElementById("system-theme-button");
     systemThemeButton?.addEventListener("click", () => {
-      localStorage.setItem("theme", "system");
+      writeStorage("localStorage", "theme", "system");
       toggleTheme(window.matchMedia("(prefers-color-scheme: dark)").matches);
     });
 
     window.matchMedia("(prefers-color-scheme: dark)")
       .addEventListener("change", event => {
-        if (localStorage.theme === "system") {
+        if (readStorage("localStorage", "theme") === "system") {
           toggleTheme(event.matches);
         }
       }
@@ -100,13 +119,13 @@ const { title, description, image = "/link-preview.png", noindex = false } = Ast
     document.addEventListener("scroll", onScroll);
   }
 
-  function animate() {
-    const animateElements = document.querySelectorAll(".animate");
+  function animate(root = document) {
+    const animateElements = root.querySelectorAll(".animate");
 
     animateElements.forEach((element, index) => {
       setTimeout(() => {
         element.classList.add("show");
-      }, index * 150);
+      }, Math.min(index * 75, 450));
     });
   }
 
@@ -122,7 +141,7 @@ const { title, description, image = "/link-preview.png", noindex = false } = Ast
     event.preventDefault();
     window.scrollTo({
       top: 0,
-      behavior: "smooth"
+      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"
     });
   }
 
@@ -155,7 +174,7 @@ function toggleTheme(dark) {
   }
 
   function preloadTheme() {
-    const userTheme = localStorage.theme;
+    const userTheme = readStorage("localStorage", "theme");
 
     if (userTheme === "light" || userTheme === "dark") {
       toggleTheme(userTheme === "dark");

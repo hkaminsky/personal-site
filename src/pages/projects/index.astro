@@ -24,9 +24,9 @@ const awards = await Promise.all(
 <PageLayout title={PROJECTS.TITLE} description={PROJECTS.DESCRIPTION} noindex>
   <Container>
     <div class="space-y-10">
-      <div class="animate font-semibold text-black dark:text-white">
+      <h1 class="animate font-semibold text-black dark:text-white">
         Projects
-      </div>
+      </h1>
       <ul class="animate flex flex-col gap-4">
         {
           projects.map((project) => (
@@ -38,16 +38,16 @@ const awards = await Promise.all(
       </ul>
 
       <section class="space-y-6">
-        <div class="animate font-semibold text-black dark:text-white">
+        <h2 class="animate font-semibold text-black dark:text-white">
           Awards & Recognition
-        </div>
+        </h2>
         <ul class="flex flex-col space-y-4">
           {
             awards.map(entry => (
               <li class="animate">
-                <div class="font-semibold text-black dark:text-white">
-                  {entry.data.organization} ({entry.data.date.getFullYear()})
-                </div>
+                <h3 class="font-semibold text-black dark:text-white">
+                  {entry.data.organization} ({entry.data.date.getUTCFullYear()})
+                </h3>
                 {entry.data.project && (
                   <div class="text-sm opacity-75">
                     {entry.data.project}

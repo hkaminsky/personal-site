@@ -1,0 +1,24 @@
+---
+import PageLayout from "@layouts/PageLayout.astro";
+import Container from "@components/Container.astro";
+import BackToPrev from "@components/BackToPrev.astro";
+import { NOT_FOUND } from "@consts";
+---
+
+<PageLayout title={NOT_FOUND.TITLE} description={NOT_FOUND.DESCRIPTION} noindex>
+  <Container>
+    <div class="space-y-6">
+      <h1 class="animate font-semibold text-black dark:text-white">
+        {NOT_FOUND.TITLE}
+      </h1>
+      <p class="animate">
+        Sorry, this page doesn't exist or has moved.
+      </p>
+      <div class="animate">
+        <BackToPrev href="/">
+          Back to home
+        </BackToPrev>
+      </div>
+    </div>
+  </Container>
+</PageLayout>

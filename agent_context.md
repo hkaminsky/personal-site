@@ -268,7 +268,7 @@ export const SOCIALS = [
 - **Dark/Light Mode:** Tailwind class-based (`dark:` variants)
 - **Color Palette:** Stone tones for backgrounds
 - **Typography:** Tailwind Typography plugin for article content
-- **Animations:** CSS transitions with `.animate` class (scroll-triggered)
+- **Animations:** CSS transitions with `.animate` class, revealed on page load by the script in `Head.astro`. Content stays visible without JavaScript or when the visitor prefers reduced motion
 
 ### Key Style Files
 
