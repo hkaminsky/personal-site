@@ -26,7 +26,7 @@ Good to know:
 
 ## Running it locally
 
-Requires [Node.js](https://nodejs.org) and [pnpm](https://pnpm.io).
+Requires [Node.js](https://nodejs.org) 24 and [pnpm](https://pnpm.io).
 
 | Command | What it does |
 | :------ | :----------- |
@@ -34,6 +34,7 @@ Requires [Node.js](https://nodejs.org) and [pnpm](https://pnpm.io).
 | `pnpm dev` | Starts the site at `localhost:4321` |
 | `pnpm build` | Checks the code and builds the site to `dist/` |
 | `pnpm preview` | Previews the built site |
+| `pnpm lint` | Checks the code for common mistakes |
 
 ## Publishing
 
