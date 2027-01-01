@@ -9,7 +9,7 @@ demoURL: "https://www.cruisecritic.com"
 
 Cruise Critic, a Tripadvisor company, helps people research and book cruises. Its site brings together cruise search, deals, reviews, news, and a community.
 
-In 2023, Cruise Critic partnered with us at Work & Co to rethink and redesign the site. They wanted to increase engagement and shopping intent, especially among new audiences. The engagement was shorter than a typical full build, so we focused on a clear strategic direction and a design foundation they could roll out through A/B testing.
+In 2023, Cruise Critic partnered with Work & Co to rethink and redesign the site, and I led the project as the product manager. Cruise Critic wanted to increase engagement and shopping intent, especially among new audiences. The engagement was shorter than a typical full build, so we focused on a clear strategic direction and a design foundation they could roll out through A/B testing.
 
 We designed toward three goals: more bookings, more repeat visits, and more free traffic through better SEO and a stronger brand. Each had its own measures, including booking conversion, 7-day repeat visits, and search rank.
 
