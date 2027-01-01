@@ -85,7 +85,6 @@ A second plugin (`src/lib/rehype-lazy-images.mjs`) lazy-loads markdown images an
 │   └── types.ts        # TypeScript types
 ├── public/
 │   ├── CNAME           # Custom domain for GitHub Pages
-│   ├── fonts/          # Custom font files
 │   └── project-images/ # Project screenshots/images
 ├── .github/workflows/  # GitHub Actions deployment
 └── astro.config.mjs    # Astro configuration
@@ -306,17 +305,6 @@ When running in Bolt.new:
 - No environment variables needed
 - Base path is `/`
 - Dev server runs on port 4321
-
-## Environment Variables (.env)
-
-The project includes Supabase configuration for potential future features:
-
-```
-VITE_SUPABASE_URL=<supabase-project-url>
-VITE_SUPABASE_ANON_KEY=<supabase-anon-key>
-```
-
-These are available for client-side use via `import.meta.env.VITE_SUPABASE_URL`.
 
 ## Common Tasks
 
