@@ -16,113 +16,50 @@ demoURL: "https://www.gatorade.com"
   </iframe>
 </div>
 
-At Work & Co, I led a cross-functional team of designers and engineers to redesign and <a href="https://work.co/news/the-new-gatorade-com/" target="_blank" rel="noopener noreferrer">rebuild Gatorade.com</a> from the ground up—moving the brand to a modern ecommerce stack and turning the site into a true direct-to-consumer destination. 
+Most people already know Gatorade, and they can buy it in plenty of other places. So before redesigning Gatorade.com, we had to answer a simpler question: why buy direct?
 
-The work spanned far beyond “a new storefront.” We helped Gatorade sharpen how they show up DTC (vs. wholesale), built a new merchandising and education strategy, launched new revenue-driving commerce features, introduced multiple customization experiences (including an AI-powered bottle creator built with Adobe Firefly), created an exclusive Drops program for super-fans, and launched Gatorade’s loyalty program.
+I led the Work & Co team of designers and engineers that <a href="https://work.co/news/the-new-gatorade-com/" target="_blank" rel="noopener noreferrer">rebuilt the site</a> on a modern ecommerce stack. I owned the product strategy and roadmap, and worked with Gatorade's ecommerce, brand, and digital product leaders from early strategy through launch.
 
-## The challenge
-
-Gatorade has massive brand awareness, but building a DTC business requires a different kind of clarity:
-
-- **Why buy direct?** The site needed a reason to exist beyond what customers can get everywhere else.
-- **How do you merchandise “beyond the core”?** A broader assortment brings more complexity: discovery, education, and decision-making matter more.
-- **How do you keep it fast, premium, and scalable?** The experience needed to feel modern and high-performing—especially as customization and personalization grew in complexity.
-
-## What I led
-
-### 1) A new DTC strategy + streamlined assortment
-
-We started by clarifying Gatorade.com’s role in the ecosystem and shaping the offering around products that differentiate direct: reusable bottles, powders, pods, chews, tablets, equipment, and customization—supported by a content and merchandising approach built for education and conversion.
+We built the offering around what sets buying direct apart: reusable bottles, customization, limited releases, and a loyalty program that also rewards what people buy elsewhere.
 
 ![Gatorade.com home page promoting customizable Gx bottles](/project-images/gatorade-images/1-gatorade-streamlined-assortment.webp)
 
-### 2) Commerce features designed to lift AOV + UPT
+## Making it personal
 
-We launched multiple features to increase basket-building and make purchasing “systems” (not single items) feel natural:
+Customers can design their own bottles and towels with colors, patterns, mascots, text, and logos. We then took that further with the <a href="https://work.co/news/gatorade-launches-generative-ai-powered-bottle-design-experience/" target="_blank" rel="noopener noreferrer">AI Bottle</a>, built with Adobe Firefly. You describe a design, and it appears on a bottle you can buy.
 
-- Bundling and add-ons
-- Upsells designed around customer intent
-- A “recirculation” approach that pairs bottles with enhancers and refills
-- Bulk ordering through a Team Shop experience
-- Gift cards
+![AI bottle designer turning prompts into custom artwork, including a cat playing basketball and an astronaut](/project-images/gatorade-images/gatorade-ai-press-asset.webp)
 
-![Stainless steel bottle product page offering discounted add-ons](/project-images/gatorade-images/2-gatorade-incentive-construct.webp)
+Generating the image was only part of the problem. We had to moderate content, keep load times reasonable, and enrich people's prompts so the results were consistently good. We also had to work out what "feels like Gatorade" means, in terms an AI system could use.
 
-### 3) Drops — limited-edition releases for super-fans
+The AI Bottle won Gold at the 2025 Indigo Design Awards. I also presented it at SXSW, with live demos for festival-goers.
 
-To make “buying direct” feel meaningfully different, we launched an exclusive **Drops** program: limited-quantity product and merchandise releases available only while inventory lasts.
+![Diagram of the bottle builder: 3D model, personalization layers, and finished front end](/project-images/gatorade-images/6-gatorade-ai-layers.webp)
 
-We built the experience to support launch moments, scarcity-driven urgency, and collaboration storytelling—helping Gatorade show up more like a culture brand when the moment calls for it.
+## Giving fans a reason to come back
 
-Drops included collaborations and releases with names like **Caitlin Clark, Eric Emanuel, DJ Khaled, Luka Dončić, Stranger Things, Kristin Juszczyk, the Florida Gators**, and more.
+Drops are limited releases, available only while they last. They gave Gatorade a place on its own site for collaborations with names like Caitlin Clark, Luka Dončić, DJ Khaled, Eric Emanuel, Kristin Juszczyk, and Stranger Things.
 
 ![Countdown to the DJ Khaled x Super Bowl LVIII x Gatorade drop](/project-images/gatorade-images/3-gatorade-khaled-drop.webp)
 
-### 4) Merchandising + education grounded in sports science
+## Rewarding purchases made anywhere
 
-We built product landing pages and PDP experiences that aren’t just “spec sheets”—they’re built for understanding, confidence, and performance context.
+I led strategy and delivery for Gatorade iD, the brand's loyalty program. We designed a custom program on Oracle CrowdTwist, with a hub where members learn how it works, earn points, and redeem rewards.
 
-That included introducing GSSI (Gatorade Sports Science Institute) research and athlete performance storytelling directly into the shopping experience, so products are framed around *when to use them, why they work, and what they’re for.*
-
-![Gatorade Pods page showing a person preparing a Gx bottle](/project-images/gatorade-images/4-gatorade-merchandising.webp)
-
-### 5) Fuel Plan — guided recommendations for athletes
-
-We created a Fuel Plan experience that helps athletes answer a few questions about their training and nutrition behaviors, then receive tailored Gatorade product recommendations—plus guidance on how and when to use them relative to workouts.
-
-This was a key moment of moving from “catalog” to “coaching.”
-
-![Personalized Fuel Plan page with recommended Gatorade, Muscle Milk, and Evolve products](/project-images/gatorade-images/5-gatorade-fuel-plan.webp)
-
-### 6) Customization experiences (and pushing the ceiling with AI)
-
-We launched a set of customization products that let customers express identity—not just pick a SKU.
-
-**Custom Bottle + Custom Towel**  
-Customers can create their own designs using color and pattern selection, pre-made mascots, custom text (with font options), and logo uploads.
-
-**Gatorade AI Bottle (Adobe Firefly-powered)**  
-We took customization to the next level with an <a href="https://work.co/news/gatorade-launches-generative-ai-powered-bottle-design-experience/" target="_blank" rel="noopener noreferrer">AI experience</a> where customers type a prompt and generate a design that appears directly on a purchasable bottle.
-
-Bringing this to life meant solving for more than UI polish:
-
-- Content moderation and security considerations
-- Performance constraints and load-time implications
-- Prompt enrichment to drive consistent, high-quality outputs
-- Brand context + prompt engineering: what does “feels like Gatorade” actually mean—and how do you translate that into an AI system?
-
-The launch earned major industry recognition, and I had the opportunity to bring the experience to SXSW—presenting and demoing it live for festival-goers and industry folks.
-<br>
-
-![AI bottle designer turning prompts into custom artwork, including a cat playing basketball and an astronaut](/project-images/gatorade-images/gatorade-ai-press-asset.webp)
-<br>
-![Diagram of the bottle builder: 3D model, personalization layers, and finished front end](/project-images/gatorade-images/6-gatorade-ai-layers.webp)
-
-### 7) Gatorade iD — loyalty program strategy + execution
-
-We launched **Gatorade iD**, Gatorade’s loyalty program, and I led both strategy and delivery: positioning, experience design, and end-to-end implementation.
-
-We implemented Oracle CrowdTwist and designed a custom program experience including a dedicated hub where members can learn the program, earn points, and redeem rewards.
-
-A key unlock was launching **omnichannel earning**—members can upload receipts from any retailer that sells Gatorade and earn points on Gatorade.com, turning everyday purchases into a relationship that continues directly with the brand.
+Members can upload a receipt from any retailer that sells Gatorade and earn points on Gatorade.com. That means someone who shops at a store can still have a direct relationship with the brand.
 
 ![Three Gatorade iD mobile screens showing members' points and rewards](/project-images/gatorade-images/7-gatorade-gid.webp)
 
-## My role
+## Helping people choose
 
-Product leadership across strategy, design, and execution:
+Selling a wider range of products meant more to explain. We brought research from the Gatorade Sports Science Institute into the shopping experience, so product pages cover when to use something and why it works.
 
-- Led the cross-functional team and overall roadmap
-- Partnered with client leadership across ecommerce, brand, and digital product
-- Defined product strategy and DTC value proposition
-- Drove prioritization, decision-making, and delivery across multiple workstreams
-- Owned launch planning across commerce and emerging experiences (AI + customization)
+![Gatorade Pods page showing a person preparing a Gx bottle](/project-images/gatorade-images/4-gatorade-merchandising.webp)
 
-## What I’m proud of
+For athletes who want more direction, Fuel Plan asks a few questions about training and nutrition, then recommends products and explains how to use them around a workout.
 
-- Turning Gatorade.com into a differentiated DTC destination—not just a store
-- Shipping “beyond core” merchandising that makes a big catalog feel clear and coach-like
-- Building basket-building systems that feel helpful, not pushy
-- Creating Drops that let the brand show up with real cultural momentum on its own platform
-- Making AI customization real, purchasable, and brand-right—without sacrificing performance or safety
-- Launching loyalty in a way that connects retail behavior back to a direct digital relationship
+![Personalized Fuel Plan page with recommended Gatorade, Muscle Milk, and Evolve products](/project-images/gatorade-images/5-gatorade-fuel-plan.webp)
+
+We designed bundles and add-ons to increase order size, pairing bottles with the refills and enhancers that go with them. Teams can also order in bulk through Team Shop.
+
+![Stainless steel bottle product page offering discounted add-ons](/project-images/gatorade-images/2-gatorade-incentive-construct.webp)
