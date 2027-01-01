@@ -1,6 +1,6 @@
 ---
 title: "Samsung"
-description: "Invasion with Galaxy x Star Wars AR experience."
+description: "An official Star Wars AR experience in the Samsung Members app"
 date: "2019-12-20"
 ---
 
@@ -16,52 +16,32 @@ date: "2019-12-20"
   </iframe>
 </div>
 
-At R/GA, Samsung was my primary client for four years. I worked as a producer alongside designers, strategists, copywriters, animators, and creative technologists to concept, plan, and deliver global marketing work around Samsung flagship device launches.
+Every Samsung Galaxy phone comes with the Samsung Members app, but very few customers ever opened it. That made it hard for Samsung to build loyalty through the app.
 
-The pace was intense and high-volume—spanning digital advertising, TV, partnerships, IRL activations, and e-commerce—often all running in parallel. The project I’m most proud of from that chapter is **Invasion #withGalaxy**, an official **Samsung x Star Wars** partnership that turned the underused Samsung Members app into a must-open experience.
+Invasion #withGalaxy gave people a reason to open it. It was an official Samsung x Star Wars partnership, timed to the release of *Star Wars: The Rise of Skywalker*. People could use the app to find film-accurate ships in AR, see them in the sky around them, and share what they saw.
 
-## The challenge
+Samsung was my primary client for four years at R/GA, where we made global marketing for its flagship device launches. That covered digital advertising, TV, partnerships, in-person activations, and ecommerce, often all at once. I led this project as the producer, working with designers, strategists, copywriters, animators, and creative technologists from concept through delivery. It's the one I'm most proud of from that time.
 
-Every Samsung Galaxy phone comes with the Samsung Members app preloaded, but very few customers ever open it—making it difficult to build habit, loyalty, or meaningful engagement through the channel.
+## Making the ships believable
 
-At the same time, the bar for Star Wars fandom is brutal: if the experience didn’t feel cinematic and authentic, it would get rejected instantly.
+Star Wars fans are a tough audience. If the experience didn't feel cinematic and authentic, they would reject it right away.
 
-## What we built
+We were given ship models, textures, and sound from the Star Wars production. The files were film quality and massive, so we had to optimize them to run smoothly on a phone. That meant protecting the quality while working within limits on performance and file size, across different devices.
 
-We created an **official Star Wars AR experience** that lived **natively inside the Samsung Members app**, timed to the release window of *Star Wars: The Rise of Skywalker*.
-
-Users could discover and view film-accurate ships in AR—bringing a “this is happening right here, right now” feeling to everyday spaces and fueling the kind of social sharing that creates real FOMO.
+We recreated the ships' animations, added their sounds, and built effects like thruster exhaust. We also used the phone's estimate of the light around it, so a ship looked like part of the scene instead of a sticker floating on top.
 
 ![Millennium Falcon in augmented reality above Times Square](/project-images/samsung-images/samsung-falcon.webp)
 
-## How we approached it
+## Rolling out city by city
 
-We were provided ship models, textures, and sound from the Star Wars production ecosystem—then did the hard work of adapting Hollywood-level fidelity into a real-time mobile AR experience.
-
-That meant:
-- Optimizing massive, film-quality assets to run smoothly on a phone
-- Recreating ship animations so the spacecraft felt alive in AR
-- Triggering authentic sound moments and adding effects (like thruster exhaust)
-- Using dynamic light estimation so the ships visually “sat” in the user’s environment instead of floating like stickers
-
-## The rollout
-
-We launched at opening weekend with a **geofenced debut at the Dolby Theatre in Los Angeles**, then expanded ship-by-ship to select cities across the U.S.
-
-Once the invasion started showing up on social, demand outpaced the plan—people wanted the ships in their cities too—so we **lifted the geofence** and let the experience scale.
+We launched on the film's opening weekend at the Dolby Theatre in Los Angeles, with a geofence that limited the experience to that location. Then we expanded ship by ship to select cities across the U.S.
 
 ![U.S. map of cities where Star Wars ships appeared, from Los Angeles to New York](/project-images/samsung-images/samsung-map.webp)
 
-## Impact
-
-Invasion #withGalaxy led to a **36% increase in daily active users** for Samsung Members during the campaign window.
+Once the ships started showing up on social, demand outpaced the plan. People wanted them in their cities too, so we lifted the geofence.
 
 ![Grid of user photos showing Star Wars ships in the sky over different places](/project-images/samsung-images/samsung-ugc.webp)
 
-## My role
+## Getting people into the app
 
-As producer, I was the connective tissue across creative, technology, and delivery—helping turn an ambitious concept into something shippable, on time, and worthy of both Samsung and Star Wars. That included:
-- Orchestrating cross-discipline production (creative, animation, tech, strategy, copy)
-- Managing a high-stakes timeline tied to a major entertainment release
-- Protecting quality while navigating real constraints (performance, file size, device variability)
-- Driving stakeholder alignment so the experience felt official—not “promotional”
+Invasion #withGalaxy led to a 36% increase in daily active users for Samsung Members during the campaign. It also won a Bronze Lion at Cannes in 2021 for augmented reality.
