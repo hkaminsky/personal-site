@@ -1,14 +1,23 @@
 ---
-import { type CollectionEntry, getCollection } from "astro:content";
+import type { CollectionEntry } from "astro:content";
 import PageLayout from "@layouts/PageLayout.astro";
 import Container from "@components/Container.astro";
 import ArrowCard from "@components/ArrowCard.astro";
 import { BLOG } from "@consts";
+import { getPosts } from "@lib/posts";
 
-const data = (await getCollection("blog"))
-  .filter(post => !post.data.draft)
-  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
-  
+// This is the /blog page. It's a dynamic route so that it's only built when there are posts.
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.length > 0 ? [{ params: { blog: "blog" }, props: { posts } }] : [];
+}
+
+type Props = {
+  posts: CollectionEntry<"blog">[];
+}
+
+const data = Astro.props.posts;
+
 type Acc = {
   [year: string]: CollectionEntry<"blog">[];
 }

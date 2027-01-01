@@ -2,7 +2,7 @@
 
 ## Overview
 
-This is Harrison Kaminsky's personal portfolio website showcasing work history, projects, awards, and blog writing. The site is built on the **Astro Nano** theme - a minimalist, lightweight portfolio template using Astro, Tailwind CSS, and TypeScript.
+This is Harrison Kaminsky's personal portfolio website showcasing work history, projects, and awards. The site is built on the **Astro Nano** theme - a minimalist, lightweight portfolio template using Astro, Tailwind CSS, and TypeScript.
 
 **Live URL:** https://harrisonkaminsky.com
 
@@ -76,6 +76,7 @@ A second plugin (`src/lib/rehype-lazy-images.mjs`) lazy-loads markdown images an
 │   ├── layouts/        # Page layout templates
 │   ├── lib/            # Utilities and plugins
 │   │   ├── utils.ts    # Helper functions
+│   │   ├── posts.ts    # Published blog posts
 │   │   ├── rehype-base-url.mjs  # Image path plugin
 │   │   └── rehype-lazy-images.mjs  # Image lazy-loading and dimensions
 │   ├── pages/          # Route pages
@@ -112,6 +113,8 @@ Content is managed via Astro Content Collections, defined in `src/content.config
 ```
 
 Blog posts are organized in folders: `src/content/blog/[slug]/index.md`
+
+There are no posts right now. `getPosts()` in `src/lib/posts.ts` returns the published posts. While it's empty, the "writing" menu link, the home page's "Latest writing" section, and the `/blog/` page (`src/pages/[blog].astro`) are left out of the build. They come back on their own when a post is published.
 
 ### Projects (`src/content/projects/`)
 
