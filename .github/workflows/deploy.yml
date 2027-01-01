@@ -10,6 +10,12 @@ permissions:
   pages: write
   id-token: write
 
+# Run one deploy at a time. A new run waits for the current one to finish,
+# because GitHub Pages rejects a deploy that starts during another.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
