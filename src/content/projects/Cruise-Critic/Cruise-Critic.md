@@ -7,80 +7,42 @@ demoURL: "https://www.cruisecritic.com"
 
 ![Redesigned Cruise Critic home page with cruise search, on desktop and mobile](/project-images/cruise-critic-images/cruise-home.webp)
 
-In June 2023 at Work & Co, we partnered with **Cruise Critic (a Tripadvisor company)** to rethink and redesign their site with a clear goal: **increase engagement and shopping intent—especially for new audiences—while setting Cruise Critic up for measurable conversion and growth over time.**
+Cruise Critic, a Tripadvisor company, helps people research and book cruises. Its site brings together cruise search, deals, reviews, news, and a community.
 
-Because the engagement was shorter than a typical full build, our focus was to define a strong strategic direction and deliver a practical, testable design foundation Cruise Critic could roll out through A/B testing.
+In 2023, Cruise Critic partnered with us at Work & Co to rethink and redesign the site. They wanted to increase engagement and shopping intent, especially among new audiences. The engagement was shorter than a typical full build, so we focused on a clear strategic direction and a design foundation they could roll out through A/B testing.
 
-## Outcomes we were driving toward
+We designed toward three goals: more bookings, more repeat visits, and more free traffic through better SEO and a stronger brand. Each had its own measures, including booking conversion, 7-day repeat visits, and search rank.
 
-We designed against three business outcomes, each with explicit success metrics:
+## Protecting ad revenue
 
-1) **Higher shopping intent and cruise bookings**  
-Measured by: percentage of shoppers moving through stages of the shopping funnel, and web booking conversion rate
+Ads were a primary source of revenue, and the redesign couldn't disrupt them. So our approach was additive: protect the revenue Cruise Critic already had while exploring new opportunities. That shaped how we expected the work to roll out, with changes introduced gradually and tested along the way.
 
-2) **Higher engagement and repeat usage**  
-Measured by: 7-day repeat visit rate, clicks per shopper, and revenue per click
+## Learning what gets in the way
 
-3) **More free traffic via improved SEO and increased brand affinity**  
-Measured by: organic traffic (free/paid), search engine rank, and direct visits
+We interviewed stakeholders, current users, and prospective users, and studied competitors and adjacent categories. First-time, casual, and avid cruisers came with different needs and mindsets.
 
-## Priority audiences
+Five problems stood out. Planning a cruise felt like work, and newer cruisers needed more guidance. People were overwhelmed by choice, overlooked Cruise Critic's expertise, and wanted booking to be simpler and more transparent. We turned those findings into a product brief that set priorities for the design, based on what people needed and what the business could support.
 
-We grounded the work in three core audiences with different needs and mindsets:
+## Narrowing the choices
 
-- **First-time cruisers**
-- **Casual cruisers**
-- **Avid cruisers**
-
-## How we approached the work
-
-We began by building shared understanding of the business and current experience, then moved quickly into research and synthesis:
-
-- Reviewed business context and the current-state user experience  
-- Led a competitive and landscape analysis (in-category and adjacent)  
-- Interviewed stakeholders, current users, and prospective users  
-- Developed personas and jobs-to-be-done  
-- Synthesized findings into a product brief with strategic imperatives to guide concepting
-
-That product brief became the anchor: a clear articulation of what the experience needed to prioritize based on both user needs and Cruise Critic’s business reality.
-
-## The big constraint
-
-A major challenge was Cruise Critic’s **ad-driven revenue model**. It couldn’t be disrupted—ads were a primary revenue source—so our approach needed to be **additive**: protect existing revenue while exploring new opportunities.
-<br>
+Quick filters help people narrow their search by things like price, rating, or a balcony view. Each result shows the itinerary, price, and reviews together, so people can weigh their options without opening every one.
 
 ![Cruise search results with quick filters, pricing, and reviews](/project-images/cruise-critic-images/cruise-search-page.webp)
 
-## Key challenges (and the opportunities they created)
-
-Our research distilled into five core challenges that shaped the design direction:
-
-1. **Planning a cruise feels like work** → Make it exciting & inspirational  
-2. **Newer cruisers need handholding** → Educate and guide them  
-3. **They’re overwhelmed by choice** → Curate options  
-4. **They overlook your expertise** → Deliver it in the right moments  
-5. **They want simplicity & transparency** → Simplify the booking process  
-
-## What we delivered
-
-Given the project timeline and the need to minimize disruption, we focused on three core user journeys and created a suite of templates + a component library that Cruise Critic could use as a scalable foundation for iterative testing.
-
-![Cruise detail page with itinerary, pricing, and booking, on desktop and mobile](/project-images/cruise-critic-images/cruise-detail-page.webp)
-
-### Core journeys we designed for
-
-- Discovering Cruise Critic through Google  
-- Learning about options while researching cruises  
-- Returning to Cruise Critic after having already gone on a cruise
+For people who want more help, we designed a chat-based cruise finder. It asks about their trip, such as how old their children are, then recommends cruises that fit.
 
 ![Chat-based cruise finder recommending family-friendly cruises from Miami](/project-images/cruise-critic-images/cruise-wizard.webp)
 
-### Deliverables
+## Bringing expertise into the search
 
-- End-to-end designs across the three journeys  
-- A set of reusable page templates  
-- A component library designed to support gradual rollout and A/B testing
+Cruise Critic's expertise is more useful when it shows up while people are deciding. We placed editor's picks and trending stories just below the search on the home page, and made Cruise Critic's favorites a filter in the results.
 
-## What I’m proud of
+## Making booking clearer
 
-This work balanced real constraints with real ambition: creating a path to higher intent, engagement, and SEO improvements **without disrupting the revenue engine** that kept the business running. We left Cruise Critic with a strategic north star and a practical toolkit to evolve the experience safely, measurably, and over time.
+The cruise page puts the starting price, cabin type, date, and number of guests in one place, next to the ship and the cities it visits. People can see what they're booking and roughly what it will cost before they commit.
+
+![Cruise detail page with itinerary, pricing, and booking, on desktop and mobile](/project-images/cruise-critic-images/cruise-detail-page.webp)
+
+## Leaving a foundation to build on
+
+We designed three journeys from end to end: discovering Cruise Critic through Google, researching options, and returning after a cruise. We delivered them with reusable page templates and a component library, so Cruise Critic could keep testing and improving the site over time.
