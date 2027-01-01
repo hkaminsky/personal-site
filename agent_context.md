@@ -310,6 +310,8 @@ When running in Bolt.new:
 
 ### Adding a New Project
 
+Read [`case_study_guide.md`](case_study_guide.md) first. It covers the writing, structure, images, and review steps. In short:
+
 1. Create folder: `src/content/projects/[ProjectName]/`
 2. Add markdown file: `[ProjectName].md` with frontmatter
 3. Add images to: `public/project-images/[project-name]-images/` (WebP, at most 1920px wide)
