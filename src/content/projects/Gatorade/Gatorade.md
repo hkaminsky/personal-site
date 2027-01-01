@@ -32,19 +32,19 @@ Customers can design their own bottles and towels with colors, patterns, mascots
 
 Generating the image was only part of the problem. We had to moderate content, keep load times reasonable, and enrich people's prompts so the results were consistently good. We also had to work out what "feels like Gatorade" means, in terms an AI system could use.
 
-I also presented the AI Bottle at SXSW, with live demos for festival-goers.
+The AI Bottle won Gold at the 2025 Indigo Design Awards. I also presented it at SXSW, with live demos for festival-goers.
 
 ![Diagram of the bottle builder: 3D model, personalization layers, and finished front end](/project-images/gatorade-images/6-gatorade-ai-layers.webp)
 
 ## Giving fans a reason to come back
 
-Drops are limited releases, available only while they last. They gave Gatorade a place on its own site for collaborations with names like Caitlin Clark, Luka Dončić, DJ Khaled, and Stranger Things.
+Drops are limited releases, available only while they last. They gave Gatorade a place on its own site for collaborations with names like Caitlin Clark, Luka Dončić, DJ Khaled, Eric Emanuel, Kristin Juszczyk, and Stranger Things.
 
 ![Countdown to the DJ Khaled x Super Bowl LVIII x Gatorade drop](/project-images/gatorade-images/3-gatorade-khaled-drop.webp)
 
 ## Rewarding purchases made anywhere
 
-I led strategy and delivery for Gatorade iD, the brand's loyalty program, which runs on Oracle CrowdTwist.
+I led strategy and delivery for Gatorade iD, the brand's loyalty program. We designed a custom program on Oracle CrowdTwist, with a hub where members learn how it works, earn points, and redeem rewards.
 
 Members can upload a receipt from any retailer that sells Gatorade and earn points on Gatorade.com. That means someone who shops at a store can still have a direct relationship with the brand.
 
@@ -60,6 +60,6 @@ For athletes who want more direction, Fuel Plan asks a few questions about train
 
 ![Personalized Fuel Plan page with recommended Gatorade, Muscle Milk, and Evolve products](/project-images/gatorade-images/5-gatorade-fuel-plan.webp)
 
-Bundles and add-ons pair bottles with the refills and enhancers that go with them. Teams can also order in bulk through Team Shop.
+We designed bundles and add-ons to increase order size, pairing bottles with the refills and enhancers that go with them. Teams can also order in bulk through Team Shop.
 
 ![Stainless steel bottle product page offering discounted add-ons](/project-images/gatorade-images/2-gatorade-incentive-construct.webp)
