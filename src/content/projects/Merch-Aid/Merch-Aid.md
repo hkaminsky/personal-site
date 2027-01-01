@@ -39,15 +39,14 @@ The platform:
 
 ## My role
 
-I joined shortly after the initial launch and jumped in wherever the work was hardest and most urgent.
+I joined shortly after the initial launch.
 
 - Managed outreach to potential partner artists and benefiting small businesses
 - Coordinated art production end-to-end
-- Worked through merchandise manufacturing logistics
+- Handled merchandise manufacturing logistics
 - Produced go-to-market assets for each daily drop (site + social)
-- Helped manage Shopify orders and customer support
 
-It was genuinely bootstrapped—high output, lots of moving pieces, and a team doing whatever it took to keep the engine running day after day.
+It was genuinely bootstrapped—high output and lots of moving pieces.
 
 ![Astor Place Hairstylists tote bag designed with New York Nico](/project-images/merch-aid/merch-aid-nynico.webp)
 
