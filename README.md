@@ -41,4 +41,4 @@ Requires [Node.js](https://nodejs.org) 24 and [pnpm](https://pnpm.io).
 
 Every push to `main` builds and publishes the site to GitHub Pages, using `.github/workflows/deploy.yml`. The `dist/` folder is generated during that build, so it isn't kept in the repo.
 
-See [`agent_context.md`](agent_context.md) for more technical detail.
+See [`agent_context.md`](agent_context.md) for more technical detail. To write or edit a project page, start with [`case_study_guide.md`](case_study_guide.md).
