@@ -7,27 +7,27 @@ demoURL: "https://www.getmerchaid.com/"
 
 ![Collage of Merch Aid shirts, tote bags, posters, and packaging](/project-images/merch-aid/merch-aid-collage.webp)
 
-Merch Aid was a scrappy, fast-moving fundraising platform built during the early months of COVID—when the future of local small businesses (especially in NYC) was suddenly in real danger. The idea was straightforward: help shuttered businesses generate urgent cash to cover rent and wages by selling merchandise people would actually want to wear—created in collaboration with artists and designers.
+Merch Aid was a fundraising platform built in the early months of COVID, when the future of local small businesses, especially in NYC, was suddenly in real danger. The idea was straightforward: help shuttered businesses raise urgent cash for rent and wages by selling merchandise people would actually want to wear, created with artists and designers.
 
 ## The problem
 
-In April 2020, the stakes were painfully clear: many NYC small businesses weren’t going to make it through lockdown. Merch Aid set out to create a new revenue stream for these neighborhood spots—one that could move quickly, scale beyond a single community, and send **100% of profits directly back to the business owners.**
+In April 2020, many NYC small businesses weren’t going to make it through lockdown. Merch Aid set out to create a new revenue stream for them, one that could move quickly, grow beyond a single community, and send **100% of profits directly back to the business owners.**
 
 ![Casa Magazines T-shirt designed by illustrator Matt Wiley](/project-images/merch-aid/merch-aid-casamag.webp)
 
-## What we built (and how it worked)
+## How it worked
 
-Merch Aid paired **mom-and-pop businesses** with **artists and designers** to create exclusive, limited merchandise for each business. The drops were intentionally time-based and repeatable: **new collaborations launched daily at 5PM**, creating a simple rhythm people could follow and show up for.
+Merch Aid paired mom-and-pop businesses with artists and designers to create limited merchandise for each business. New collaborations launched daily at 5PM, which gave people a simple rhythm to follow and show up for.
 
-The roster of collaborators included names like **Paula Scher, Timothy Goodman, Debbie Millman, and New York Nico**, alongside many others—each teaming up with a small business to create something special and worth rallying around.
+The collaborators included Paula Scher, Timothy Goodman, Debbie Millman, and New York Nico, alongside many others.
 
-Merch Aid started in NYC and quickly expanded beyond it, supporting small businesses in places like **LA and Austin** as well.
+Merch Aid started in NYC and quickly expanded, supporting small businesses in places like LA and Austin as well.
 
 ![Framed La Bonbonniere poster designed by Paula Scher](/project-images/merch-aid/merch-aid-labon.webp)
 
-## Launch + results
+## Results
 
-The response was immediate. Drops routinely sold out within hours, and social sharing became a huge driver—people posting what they bought and shouting out the places they were trying to keep alive.
+The response was immediate. Drops routinely sold out within hours, and social sharing became a huge driver, with people posting what they bought and shouting out the places they were trying to keep alive.
 
 The platform:
 
@@ -39,15 +39,15 @@ The platform:
 
 ## My role
 
-I joined shortly after the initial launch and jumped in wherever the work was hardest and most urgent.
+I joined shortly after the initial launch and jumped in wherever the work was most urgent.
 
 - Managed outreach to potential partner artists and benefiting small businesses
-- Coordinated art production end-to-end
+- Coordinated art production from start to finish
 - Worked through merchandise manufacturing logistics
 - Produced go-to-market assets for each daily drop (site + social)
 - Helped manage Shopify orders and customer support
 
-It was genuinely bootstrapped—high output, lots of moving pieces, and a team doing whatever it took to keep the engine running day after day.
+It was a bootstrapped effort, with a lot of moving pieces and a new drop to get out every day.
 
 ![Astor Place Hairstylists tote bag designed with New York Nico](/project-images/merch-aid/merch-aid-nynico.webp)
 
