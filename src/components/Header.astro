@@ -2,6 +2,9 @@
 import Container from "@components/Container.astro";
 import Link from "@components/Link.astro";
 import Logo from "@components/Logo.astro";
+import { getPosts } from "@lib/posts";
+
+const hasPosts = (await getPosts()).length > 0;
 ---
 
 <header>
@@ -20,12 +23,14 @@ import Logo from "@components/Logo.astro";
         <Link href="/projects">
           projects
         </Link>
-        <span>
-          {`/`}
-        </span>
-        <Link href="/blog">
-          writing
-        </Link>
+        {hasPosts && (
+          <span>
+            {`/`}
+          </span>
+          <Link href="/blog">
+            writing
+          </Link>
+        )}
       </nav>
     </div>
   </Container>
