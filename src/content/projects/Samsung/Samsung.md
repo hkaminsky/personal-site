@@ -16,9 +16,9 @@ date: "2019-12-20"
   </iframe>
 </div>
 
-At R/GA, Samsung was my primary client for four years. I worked as a producer alongside designers, strategists, copywriters, animators, and creative technologists to concept, plan, and deliver global marketing work around Samsung flagship device launches.
+At R/GA, Samsung was my primary client for four years. I led projects as a producer, working with designers, strategists, copywriters, animators, and creative technologists to concept, plan, and deliver global marketing work around Samsung flagship device launches.
 
-The pace was intense and high-volume—spanning digital advertising, TV, partnerships, IRL activations, and e-commerce—often all running in parallel. The project I’m most proud of from that chapter is **Invasion #withGalaxy**, an official **Samsung x Star Wars** partnership that turned the underused Samsung Members app into a must-open experience.
+The work spanned digital advertising, TV, partnerships, IRL activations, and e-commerce, often all running in parallel. The project I’m most proud of from that chapter is **Invasion #withGalaxy**, an official **Samsung x Star Wars** partnership that turned the underused Samsung Members app into a must-open experience.
 
 ## The challenge
 
@@ -30,13 +30,13 @@ At the same time, the bar for Star Wars fandom is brutal: if the experience didn
 
 We created an **official Star Wars AR experience** that lived **natively inside the Samsung Members app**, timed to the release window of *Star Wars: The Rise of Skywalker*.
 
-Users could discover and view film-accurate ships in AR—bringing a “this is happening right here, right now” feeling to everyday spaces and fueling the kind of social sharing that creates real FOMO.
+Users could discover and view film-accurate ships in AR—bringing a “this is happening right here, right now” feeling to everyday spaces and fueling social sharing.
 
 ![Millennium Falcon in augmented reality above Times Square](/project-images/samsung-images/samsung-falcon.webp)
 
 ## How we approached it
 
-We were provided ship models, textures, and sound from the Star Wars production ecosystem—then did the hard work of adapting Hollywood-level fidelity into a real-time mobile AR experience.
+We were provided ship models, textures, and sound from the Star Wars production ecosystem—then adapted Hollywood-level fidelity into a real-time mobile AR experience.
 
 That meant:
 - Optimizing massive, film-quality assets to run smoothly on a phone
@@ -60,7 +60,7 @@ Invasion #withGalaxy led to a **36% increase in daily active users** for Samsung
 
 ## My role
 
-As producer, I was the connective tissue across creative, technology, and delivery—helping turn an ambitious concept into something shippable, on time, and worthy of both Samsung and Star Wars. That included:
+As producer, I led the project across creative, technology, and delivery, turning an ambitious concept into something shippable, on time, and worthy of both Samsung and Star Wars. That included:
 - Orchestrating cross-discipline production (creative, animation, tech, strategy, copy)
 - Managing a high-stakes timeline tied to a major entertainment release
 - Protecting quality while navigating real constraints (performance, file size, device variability)
